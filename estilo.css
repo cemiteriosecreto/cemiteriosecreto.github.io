@@ -1,0 +1,16 @@
+:root{--fundo:#1e1238;--cartao:#2d1d52;--borda:#5b3fa0;--texto:#f3ecff;--suave:#c9b8ec;--ouro:#ffc93c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 "Nunito",system-ui,sans-serif}
+a{color:var(--ouro)}
+.topo{background:url(/fundo-menu.webp) center top/cover;text-align:center;padding:40px 16px 56px}
+.topo img.logo{width:min(340px,80vw);height:auto}
+.topo p{font-size:1.15rem;font-weight:700;margin:8px 0 24px;text-shadow:0 2px 6px #0008}
+.botao{display:inline-block;background:var(--ouro);color:#3a2200;font-weight:900;text-decoration:none;padding:14px 28px;border-radius:999px;box-shadow:0 4px 0 #b07d00}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+.cartao{background:var(--cartao);border:2px solid var(--borda);border-radius:20px;padding:20px 22px;margin:0 0 20px}
+h1,h2{font-family:"Fredoka",system-ui,sans-serif;line-height:1.2}
+h2{color:var(--ouro);font-size:1.2rem;margin:0 0 8px}
+ul{padding-left:20px}
+.suave{color:var(--suave);font-size:.9rem}
+footer{text-align:center;color:var(--suave);font-size:.9rem;padding:0 16px 40px}
+footer a{margin:0 8px}
