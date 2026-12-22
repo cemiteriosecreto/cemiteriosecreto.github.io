@@ -17,3 +17,4 @@ footer a{margin:0 8px}
 .aviso-apagar{border:2px solid var(--ouro);border-radius:16px;padding:12px 16px;margin:0 0 20px;font-weight:900}
 .aviso-apagar a{text-decoration:none}
 #apagar-dados{scroll-margin-top:16px}
+a{overflow-wrap:anywhere}
