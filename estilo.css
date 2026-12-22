@@ -15,8 +15,6 @@ ul{padding-left:20px}
 .topo img.logo{width:min(340px,80vw);filter:drop-shadow(0 6px 12px #0009)}
 .topo p{font-size:1.15rem;font-weight:900;margin:8px 0 22px;text-shadow:0 2px 6px #000b}
 .botao{display:inline-block;background:var(--ouro);color:#3a2200;font-weight:900;text-decoration:none;padding:14px 28px;border-radius:999px;box-shadow:0 4px 0 var(--ouro-esc)}
-.fita-faixa{overflow:hidden;margin-top:-22px;padding:8px 0;position:relative;z-index:1;pointer-events:none}
-.fita{display:block;width:calc(100% + 40px);max-width:none;margin:0 -20px;transform:rotate(-2deg)}
 
 main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
 .cartao{background:var(--cartao);border:2px solid var(--borda);border-radius:20px;padding:20px 22px;margin:0 0 20px;box-shadow:0 8px 24px #0004}
