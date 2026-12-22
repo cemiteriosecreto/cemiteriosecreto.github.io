@@ -4,6 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cemitério Secreto</title>
 <meta name="description" content="Jogo de lógica para Android: ache as vítimas e prenda o assassino.">
+<meta name="theme-color" content="#1e1238">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/estilo.css">
 </head>
@@ -13,19 +14,43 @@
   <p>Ache as vítimas. Prenda o assassino.</p>
   <span class="botao">Em breve no Google Play</span>
 </header>
+<div class="fita-faixa"><img class="fita" src="/img/fita-policial.webp" alt=""></div>
 <main>
-  <section class="cartao">
-    <h2>O jogo</h2>
-    <p>Um assassino enterrou suas vítimas numa propriedade dividida em áreas coloridas. Ele sempre segue as mesmas regras: uma cova em cada linha, em cada coluna e em cada área, e as covas nunca se tocam. Só existe uma solução, e dá para chegar nela só com lógica.</p>
-    <ul>
-      <li>Mais de 1000 casos, do 5×5 ao 11×11</li>
-      <li>Modo Pesadelo 12×12, para quem quer o desafio máximo</li>
-      <li>Ranking semanal e desafios entre amigos</li>
-    </ul>
+  <section class="cartao caso">
+    <img class="corvo" src="/img/corvo-lupa.webp" alt="O corvo detetive com uma lupa">
+    <h2>O caso</h2>
+    <p>Um assassino enterrou suas vítimas numa propriedade dividida em áreas coloridas. Ele sempre segue as mesmas regras, e só existe uma solução. Dá para chegar nela <b>só com lógica</b>, sem chute.</p>
+  </section>
+
+  <section class="cartao regras-bloco">
+    <h2>As regras do assassino</h2>
+    <div class="regras-grade">
+      <ol class="regras">
+        <li><span class="num">1</span><span>Uma cova em cada <b>linha</b>.</span></li>
+        <li><span class="num">2</span><span>Uma cova em cada <b>coluna</b>.</span></li>
+        <li><span class="num">3</span><span>Uma cova em cada <b>área colorida</b>.</span></li>
+        <li><span class="num">4</span><span>Covas <b>nunca se tocam</b>, nem na diagonal.</span></li>
+      </ol>
+      <figure><div class="tabuleiro" role="img" aria-label="Exemplo de tabuleiro 5 por 5 resolvido, com uma caveira em cada linha, coluna e área"><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-0.webp)"><img class="cav" src="/img/caveira-0.webp" alt=""></span><span style="background-image:url(/img/casa-0.webp)"></span><span style="background-image:url(/img/casa-1.webp)"><img class="cav" src="/img/caveira-1.webp" alt=""></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-0.webp)"></span><span style="background-image:url(/img/casa-0.webp)"></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-2.webp)"><img class="cav" src="/img/caveira-2.webp" alt=""></span><span style="background-image:url(/img/casa-2.webp)"></span><span style="background-image:url(/img/casa-0.webp)"></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-1.webp)"></span><span style="background-image:url(/img/casa-4.webp)"></span><span style="background-image:url(/img/casa-3.webp)"><img class="cav" src="/img/caveira-3.webp" alt=""></span><span style="background-image:url(/img/casa-4.webp)"></span><span style="background-image:url(/img/casa-4.webp)"><img class="cav" src="/img/caveira-4.webp" alt=""></span><span style="background-image:url(/img/casa-4.webp)"></span><span style="background-image:url(/img/casa-4.webp)"></span><span style="background-image:url(/img/casa-3.webp)"></span></div><figcaption>Um caso 5×5 resolvido</figcaption></figure>
+    </div>
+  </section>
+
+  <h2 class="titulo-secao">O que espera por você</h2>
+  <div class="recursos">
+    <div class="recurso"><img src="/img/lupa-evidencia.webp" alt=""><h3>Mais de 1000 casos</h3><p>Do 5×5 ao 11×11, ficando mais difíceis aos poucos.</p></div>
+    <div class="recurso"><img src="/img/caveira.webp" alt=""><h3>Modo Pesadelo</h3><p>Tabuleiros 12×12 para quem quer o desafio máximo.</p></div>
+    <div class="recurso"><img src="/img/ic-trofeu.webp" alt=""><h3>Ranking semanal</h3><p>Resolva casos, ganhe estrelas e suba no pódio.</p></div>
+    <div class="recurso"><img src="/img/corvo-aponta.webp" alt=""><h3>Desafios entre amigos</h3><p>Adicione amigos e provoque quem ficar para trás.</p></div>
+  </div>
+
+  <section class="cartao chamada">
+    <img src="/img/corvo-ola.webp" alt="">
+    <div><h2>Em breve no Google Play</h2><p>O jogo está em fase de testes. Logo você poderá baixar e investigar o primeiro caso.</p></div>
   </section>
 </main>
 <footer>
-  <a href="/privacidade/">Política de Privacidade</a> · <a href="mailto:suporte@bnsabine.com.br">Contato</a>
+  <img class="rodape-cena" src="/img/vit-cenario-rodape.webp" alt="">
+  <nav><a href="/privacidade/">Política de Privacidade</a> · <a href="mailto:suporte@bnsabine.com.br">Contato</a></nav>
   <p>© 2026 Bnsabine</p>
 </footer>
 </body>
